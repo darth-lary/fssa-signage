@@ -1,9 +1,9 @@
 {
  "faculty": "FACULTATEA DE SISTEME DE SECURITATE AERIANĂ — Brașov",
  "week": {
-  "start": "2026-11-30",
-  "end": "2026-12-04",
-  "label": "Săptămâna 30 Noiembrie - 04 Decembrie 2026"
+  "start": "2026-12-07",
+  "end": "2026-12-11",
+  "label": "Săptămâna 07 - 11 Decembrie 2026"
  },
  "days": [
   "Luni",
@@ -77,998 +77,1760 @@
   "E-10": [
    {
     "day": 2,
+    "module": 1,
+    "title": "Sisteme de artilerie antiaeriană",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "C",
+    "nr": "10",
+    "scope": "131"
+   },
+   {
+    "day": 2,
+    "module": 2,
+    "title": "Sisteme de artilerie antiaeriană",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "S",
+    "nr": "5",
+    "scope": "131 Gp.2"
+   },
+   {
+    "day": 2,
+    "module": 6,
+    "title": "Sisteme aeriene autonome",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "S",
+    "nr": "4",
+    "scope": "121"
+   },
+   {
+    "day": 3,
     "module": 3,
     "title": "Sisteme de artilerie antiaeriană",
     "group": "AN III Ra.Art.A.A./FA Gr.131",
     "kind": "C",
-    "nr": "9",
+    "nr": "11",
     "scope": "131"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Sisteme de artilerie antiaeriană",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "S",
+    "nr": "5",
+    "scope": "131 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 5,
+    "title": "Sisteme aeriene autonome",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "C",
+    "nr": "15",
+    "scope": "121"
    }
   ],
   "E-13": [],
   "E-26": [
    {
-    "day": 3,
+    "day": 0,
     "module": 1,
-    "title": "Rețele de calculatoare",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "L",
-    "nr": "10",
-    "scope": "311/2 Gp.2"
-   },
-   {
-    "day": 3,
-    "module": 2,
-    "title": "Rețele de calculatoare",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "L",
-    "nr": "10",
-    "scope": "311/2 Gp.1"
-   },
-   {
-    "day": 3,
-    "module": 3,
-    "title": "Rețele de calculatoare",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "L",
-    "nr": "10",
-    "scope": "311/1 Gp.2"
-   },
-   {
-    "day": 3,
-    "module": 4,
-    "title": "Rețele de calculatoare",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "L",
-    "nr": "10",
-    "scope": "311/1 Gp.1"
-   },
-   {
-    "day": 3,
-    "module": 5,
     "title": "Rețele de calculatoare",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "L",
     "nr": "9",
-    "scope": "111 Gp.2"
+    "scope": "111 Gp.4"
    },
    {
-    "day": 3,
+    "day": 0,
+    "module": 2,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Radiolocaţie Gr.311/1",
+    "kind": "L",
+    "nr": "11",
+    "scope": "311/1 Gp.2"
+   },
+   {
+    "day": 0,
+    "module": 3,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "10",
+    "scope": "111 Gp.4"
+   },
+   {
+    "day": 0,
+    "module": 4,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "10",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 0,
+    "module": 5,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "11",
+    "scope": "111 Gp.4"
+   },
+   {
+    "day": 0,
     "module": 6,
     "title": "Rețele de calculatoare",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "L",
-    "nr": "9",
+    "nr": "10",
+    "scope": "111 Gp.2"
+   },
+   {
+    "day": 2,
+    "module": 4,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "10",
+    "scope": "111 Gp.3"
+   },
+   {
+    "day": 2,
+    "module": 5,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "11",
+    "scope": "111 Gp.3"
+   },
+   {
+    "day": 2,
+    "module": 6,
+    "title": "Rețele de calculatoare",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "L",
+    "nr": "11",
+    "scope": "311/2 Gp.1"
+   },
+   {
+    "day": 4,
+    "module": 2,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Radiolocaţie Gr.311/1",
+    "kind": "L",
+    "nr": "11",
+    "scope": "311/1 Gp.1"
+   },
+   {
+    "day": 4,
+    "module": 3,
+    "title": "Rețele de calculatoare",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "11",
     "scope": "111 Gp.1"
    },
    {
     "day": 4,
     "module": 4,
     "title": "Rețele de calculatoare",
-    "group": "AN I Ra.Art.A.A. Gr.111",
+    "group": "AN I REFA Gr.311/2",
     "kind": "L",
-    "nr": "9",
-    "scope": "111 Gp.3"
+    "nr": "11",
+    "scope": "311/2 Gp.2"
    }
   ],
-  "E-27": [],
-  "E-31": [
-   {
-    "day": 2,
-    "module": 1,
-    "title": "Antene și propagarea undelor electromagnetice",
-    "group": "AN II Ra.Art.A.A. Gr.121",
-    "kind": "C",
-    "nr": "10",
-    "scope": "121"
-   },
+  "E-27": [
    {
     "day": 2,
     "module": 4,
-    "title": "Măsurarea, achiziția și afișarea datelor",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "C",
-    "nr": "9",
-    "scope": "311"
-   },
+    "title": "Construcția și funcționarea instalațiilor de RzEl III",
+    "group": "AN III Rz.El. COM Gr.331/3",
+    "kind": "L",
+    "nr": "5",
+    "scope": "331/3"
+   }
+  ],
+  "E-31": [
    {
-    "day": 3,
-    "module": 1,
-    "title": "Limba engleză V",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
-    "kind": "C",
-    "nr": "6",
-    "scope": "331"
-   },
-   {
-    "day": 3,
+    "day": 0,
     "module": 2,
-    "title": "Prelucrare numerică a semnalelor specifice de RDLC și RzEl",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
-    "kind": "C",
-    "nr": "9",
-    "scope": "331"
-   },
-   {
-    "day": 3,
-    "module": 3,
     "title": "Tactica armelor",
     "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
     "kind": "C",
-    "nr": "7",
+    "nr": "8",
     "scope": "331"
    },
    {
-    "day": 3,
-    "module": 4,
-    "title": "Securitate militară",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "S",
-    "nr": "5",
-    "scope": "111 Gp.1"
+    "day": 0,
+    "module": 3,
+    "title": "Limba engleză",
+    "group": "AN IV Av.Nav./elic. Gr.241/2",
+    "kind": "L",
+    "nr": "9",
+    "scope": "241/2"
    },
    {
-    "day": 4,
-    "module": 2,
-    "title": "Metodologia cercetării științifice",
-    "group": "AN III Ra.Art.A.A./FA Gr.131",
-    "kind": "A",
-    "nr": "5",
-    "scope": "131 Gp.1"
-   }
-  ],
-  "E-37": [],
-  "E-38": [
+    "day": 0,
+    "module": 5,
+    "title": "Sisteme aeriene autonome",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "C",
+    "nr": "13",
+    "scope": "121"
+   },
    {
-    "day": 2,
+    "day": 1,
+    "module": 1,
+    "title": "Teoria comunicării și relații publice",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "C",
+    "nr": "11",
+    "scope": "321"
+   },
+   {
+    "day": 1,
     "module": 2,
     "title": "Antene și propagarea undelor electromagnetice",
     "group": "AN II Ra.Art.A.A. Gr.121",
-    "kind": "L",
-    "nr": "5",
-    "scope": "121 Gp.2"
+    "kind": "C",
+    "nr": "11",
+    "scope": "121"
+   },
+   {
+    "day": 1,
+    "module": 3,
+    "title": "Măsurarea, achiziția și afișarea datelor",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "C",
+    "nr": "10",
+    "scope": "311"
+   },
+   {
+    "day": 1,
+    "module": 4,
+    "title": "Teoria comunicării și relații publice",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "S",
+    "nr": "4",
+    "scope": "121"
    },
    {
     "day": 2,
     "module": 3,
     "title": "Bazele electronicii",
     "group": "AN I Av.Nav./avioane Gr.211/1",
-    "kind": "L",
-    "nr": "4",
-    "scope": "211/1 Gp.1"
+    "kind": "C",
+    "nr": "11",
+    "scope": "211"
    },
    {
     "day": 3,
     "module": 1,
-    "title": "Măsurarea, achiziția și afișarea datelor",
-    "group": "AN I Radiolocaţie Gr.311/1",
+    "title": "Antene și propagarea undelor electromagnetice",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "C",
+    "nr": "12",
+    "scope": "121"
+   },
+   {
+    "day": 4,
+    "module": 3,
+    "title": "Bazele electronicii",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "C",
+    "nr": "12",
+    "scope": "211"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "1",
+    "time": "16:00-17:30",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "1",
+    "time": "17:40-19:10",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "2",
+    "time": "08:00-09:30",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "2",
+    "time": "09:40-11:10",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SSA an II",
+    "kind": "S",
+    "nr": "4",
+    "time": "11:20-12:50",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SSA an II",
+    "kind": "S",
+    "nr": "5",
+    "time": "13:00-14:30",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SSA an II",
+    "kind": "S",
+    "nr": "6",
+    "time": "14:40-16:10",
+    "scope": "SSA an II"
+   }
+  ],
+  "E-37": [
+   {
+    "day": 2,
+    "module": 2,
+    "title": "Prelucrare numerică a semnalelor specifice de RDLC și RzEl",
+    "group": "AN III Rz.El. COM Gr.331/3",
     "kind": "L",
     "nr": "5",
-    "scope": "311/1 Gp.2"
+    "scope": "331/3"
+   },
+   {
+    "day": 2,
+    "module": 4,
+    "title": "Prelucrare numerică a semnalelor specifice de RDLC și RzEl",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "kind": "L",
+    "nr": "5",
+    "scope": "331/2"
+   },
+   {
+    "day": 3,
+    "module": 1,
+    "title": "Prelucrare numerică a semnalelor specifice de RDLC și RzEl",
+    "group": "AN III Radiolocaţie Gr.331/1",
+    "kind": "L",
+    "nr": "5",
+    "scope": "331/1"
+   }
+  ],
+  "E-38": [
+   {
+    "day": 1,
+    "module": 4,
+    "title": "Măsurarea, achiziția și afișarea datelor",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "L",
+    "nr": "6",
+    "scope": "311/2 Gp.2"
+   },
+   {
+    "day": 2,
+    "module": 4,
+    "title": "Măsurarea, achiziția și afișarea datelor",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "L",
+    "nr": "6",
+    "scope": "311/2 Gp.1"
    },
    {
     "day": 3,
     "module": 2,
-    "title": "Măsurarea, achiziția și afișarea datelor",
-    "group": "AN I REFA Gr.311/2",
+    "title": "Bazele electronicii",
+    "group": "AN I Av.Nav./elicoptere Gr.211/2",
     "kind": "L",
     "nr": "5",
-    "scope": "311/2 Gp.2"
+    "scope": "211/2"
    },
    {
     "day": 3,
     "module": 3,
+    "title": "Bazele electronicii",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "L",
+    "nr": "5",
+    "scope": "211/1 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Bazele electronicii",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "L",
+    "nr": "5",
+    "scope": "211/1 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 1,
     "title": "Măsurarea, achiziția și afișarea datelor",
     "group": "AN I Radiolocaţie Gr.311/1",
     "kind": "L",
-    "nr": "5",
+    "nr": "6",
     "scope": "311/1 Gp.1"
    },
    {
     "day": 4,
-    "module": 1,
-    "title": "Antene și propagarea undelor electromagnetice",
-    "group": "AN II Ra.Art.A.A. Gr.121",
-    "kind": "L",
-    "nr": "5",
-    "scope": "121 Gp.1"
-   },
-   {
-    "day": 4,
     "module": 2,
-    "title": "Bazele electronicii",
-    "group": "AN I Av.Nav./avioane Gr.211/1",
-    "kind": "L",
-    "nr": "4",
-    "scope": "211/1 Gp.2"
-   },
-   {
-    "day": 4,
-    "module": 3,
-    "title": "Bazele electronicii",
-    "group": "AN I Av.Nav./elicoptere Gr.211/2",
-    "kind": "L",
-    "nr": "4",
-    "scope": "211/2"
-   },
-   {
-    "day": 4,
-    "module": 4,
     "title": "Măsurarea, achiziția și afișarea datelor",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "L",
-    "nr": "5",
-    "scope": "311/2 Gp.1"
-   }
-  ],
-  "E-39": [],
-  "E-40": [
-   {
-    "day": 3,
-    "module": 2,
-    "title": "Studiu",
-    "group": "AN III UAV/UAS Gr.631",
-    "kind": "",
-    "nr": "",
-    "scope": "631 Gp.3"
-   },
-   {
-    "day": 3,
-    "module": 3,
-    "title": "Circuite electrice și sisteme de conversie electromecanică",
-    "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "C",
-    "nr": "11",
-    "scope": "321"
-   },
-   {
-    "day": 3,
-    "module": 4,
-    "title": "Antene și propagarea undelor electromagnetice",
-    "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "C",
-    "nr": "10",
-    "scope": "321"
-   },
-   {
-    "day": 4,
-    "module": 2,
-    "title": "Circuite electrice și sisteme de conversie electromecanică",
-    "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "C",
-    "nr": "12",
-    "scope": "321"
-   },
-   {
-    "day": 4,
-    "module": 5,
-    "title": "Managementul spectrului electromagnetic",
-    "group": "Master MSLFA an I",
+    "group": "AN I Radiolocaţie Gr.311/1",
     "kind": "L",
     "nr": "6",
-    "time": "16:00-17:30",
-    "scope": "MSLFA an I"
-   },
-   {
-    "day": 5,
-    "module": 1,
-    "title": "Managementul spectrului electromagnetic",
-    "group": "Master MSLFA an I",
-    "kind": "C",
-    "nr": "11",
-    "time": "08:00-09:30",
-    "scope": "MSLFA an I"
-   },
-   {
-    "day": 5,
-    "module": 2,
-    "title": "Managementul spectrului electromagnetic",
-    "group": "Master MSLFA an I",
-    "kind": "C",
-    "nr": "12",
-    "time": "09:40-11:10",
-    "scope": "MSLFA an I"
-   },
-   {
-    "day": 5,
-    "module": 3,
-    "title": "Managementul spectrului electromagnetic",
-    "group": "Master MSLFA an I",
-    "kind": "C",
-    "nr": "13",
-    "time": "11:20-12:50",
-    "scope": "MSLFA an I"
-   },
-   {
-    "day": 5,
-    "module": 4,
-    "title": "Managementul spectrului electromagnetic",
-    "group": "Master MSLFA an I",
-    "kind": "C",
-    "nr": "14",
-    "time": "13:00-14:30",
-    "scope": "MSLFA an I"
-   },
-   {
-    "day": 5,
-    "module": 4,
-    "title": "Managementul spectrului electromagnetic",
-    "group": "Master MSLFA an I",
-    "kind": "L",
-    "nr": "7",
-    "time": "14:40-16:10",
-    "scope": "MSLFA an I"
+    "scope": "311/1 Gp.2"
    }
   ],
-  "E-44": [
+  "E-39": [
    {
-    "day": 4,
-    "module": 2,
-    "title": "Informatică Aplicată",
-    "group": "AN I Av.Nav./avioane Gr.211/1",
-    "kind": "L",
-    "nr": "10",
-    "scope": "211/1 Gp.1"
-   },
-   {
-    "day": 4,
-    "module": 3,
-    "title": "Informatică Aplicată",
-    "group": "AN I Av.Nav./avioane Gr.211/1",
-    "kind": "L",
-    "nr": "10",
-    "scope": "211/1 Gp.2"
-   },
-   {
-    "day": 4,
-    "module": 4,
-    "title": "Informatică Aplicată",
-    "group": "AN I Av.Nav./elicoptere Gr.211/2",
-    "kind": "L",
-    "nr": "10",
-    "scope": "211/2"
-   }
-  ],
-  "E-45": [
-   {
-    "day": 2,
-    "module": 2,
-    "title": "Metodologia cercetării științifice",
-    "group": "AN III Ra.Art.A.A./FA Gr.131",
-    "kind": "C",
-    "nr": "5",
-    "scope": "131"
-   },
-   {
-    "day": 2,
+    "day": 1,
     "module": 3,
     "title": "Limba engleză",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "C",
-    "nr": "7",
-    "scope": "311"
+    "group": "AN II Meteorologie Gr.521",
+    "kind": "L",
+    "nr": "13",
+    "scope": "521"
    },
    {
     "day": 3,
     "module": 1,
-    "title": "Psihologia liderului",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "C",
-    "nr": "10",
-    "scope": "111"
-   },
-   {
-    "day": 3,
-    "module": 3,
-    "title": "Psihologia liderului",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "C",
-    "nr": "11",
-    "scope": "111"
-   },
-   {
-    "day": 3,
-    "module": 4,
-    "title": "Teoria tragerilor antiaeriene (art)",
-    "group": "AN II Ra.Art.A.A. Gr.121",
-    "kind": "C",
-    "nr": "8",
-    "scope": "121"
-   },
-   {
-    "day": 4,
-    "module": 1,
-    "title": "Informatică Aplicată",
-    "group": "AN I Av.Nav./avioane Gr.211/1",
-    "kind": "C",
-    "nr": "15",
-    "scope": "211"
-   }
-  ],
-  "E-46": [
-   {
-    "day": 2,
-    "module": 2,
-    "title": "Studiu",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "",
-    "nr": "",
-    "scope": "111 Gp.1"
-   },
-   {
-    "day": 2,
-    "module": 3,
-    "title": "Tactica armelor",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
-    "kind": "C",
+    "title": "Semnale și circuite electronice pentru RDLC și RzEl",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "L",
     "nr": "6",
-    "scope": "331"
-   },
-   {
-    "day": 2,
-    "module": 4,
-    "title": "Prelucrare numerică a semnalelor specifice de RDLC și RzEl",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
-    "kind": "C",
-    "nr": "8",
-    "scope": "331"
-   },
-   {
-    "day": 2,
-    "module": 5,
-    "title": "Tactică de specialitate pentru RzEl in FA II",
-    "group": "331/2 + 331/3",
-    "kind": "C",
-    "nr": "9",
-    "scope": "331/2+331/3"
-   },
-   {
-    "day": 3,
-    "module": 1,
-    "title": "Semnale și circuite electronice în sistemele de artilerie și rachete antiaeriene",
-    "group": "AN II Ra.Art.A.A. Gr.121",
-    "kind": "C",
-    "nr": "12",
-    "scope": "121"
-   },
-   {
-    "day": 3,
-    "module": 2,
-    "title": "Studiu",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "",
-    "nr": "",
-    "scope": "111 Gp.1"
+    "scope": "321/1 Gp.1"
    },
    {
     "day": 3,
     "module": 2,
     "title": "Semnale și circuite electronice pentru RDLC și RzEl",
+    "group": "AN II Rz. Electr. Gr.321/2",
+    "kind": "L",
+    "nr": "6",
+    "scope": "321/2"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Semnale și circuite electronice pentru RDLC și RzEl",
     "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "S",
-    "nr": "5",
-    "scope": "321"
-   },
-   {
-    "day": 3,
-    "module": 4,
-    "title": "Studiu",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "",
-    "nr": "",
-    "scope": "111 Gp.1"
-   },
-   {
-    "day": 4,
-    "module": 1,
-    "title": "Tactică de specialitate pentru RzEl in FA II",
-    "group": "AN III Rz.El. COM Gr.331/3",
-    "kind": "S",
-    "nr": "5",
-    "scope": "331/3"
-   },
-   {
-    "day": 4,
-    "module": 2,
-    "title": "Tactică de specialitate pentru RDLC II",
-    "group": "AN III Radiolocaţie Gr.331/1",
-    "kind": "C",
-    "nr": "9",
-    "scope": "331/1"
-   },
-   {
-    "day": 4,
-    "module": 4,
-    "title": "Tactică de specialitate pentru RzEl in FA II",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
-    "kind": "S",
-    "nr": "5",
-    "scope": "331/2"
-   }
-  ],
-  "E-51": [
-   {
-    "day": 2,
-    "module": 1,
-    "title": "Fizica",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.1"
-   },
-   {
-    "day": 2,
-    "module": 2,
-    "title": "Fizica",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.2"
-   },
-   {
-    "day": 3,
-    "module": 1,
-    "title": "Fizica",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "L",
-    "nr": "5",
-    "scope": "311/1 Gp.1"
-   },
-   {
-    "day": 3,
-    "module": 2,
-    "title": "Fizica",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "L",
-    "nr": "5",
-    "scope": "311/1 Gp.2"
-   },
-   {
-    "day": 3,
-    "module": 3,
-    "title": "Fizica",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "L",
-    "nr": "5",
-    "scope": "311/2 Gp.1"
-   },
-   {
-    "day": 3,
-    "module": 4,
-    "title": "Fizica",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "L",
-    "nr": "5",
-    "scope": "311/2 Gp.2"
-   },
-   {
-    "day": 4,
-    "module": 2,
-    "title": "Fizica",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.3"
-   },
-   {
-    "day": 4,
-    "module": 3,
-    "title": "Fizica",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.4"
-   }
-  ],
-  "E-52": [
-   {
-    "day": 2,
-    "module": 2,
-    "title": "Matematica aplicată",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.3"
-   },
-   {
-    "day": 3,
-    "module": 1,
-    "title": "Matematica aplicată",
-    "group": "AN I REFA Gr.311/2",
     "kind": "L",
     "nr": "6",
-    "scope": "311/2 Gp.1"
-   },
-   {
-    "day": 3,
-    "module": 2,
-    "title": "Matematica aplicată",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "L",
-    "nr": "6",
-    "scope": "311/1 Gp.1"
-   },
-   {
-    "day": 3,
-    "module": 3,
-    "title": "Matematica aplicată",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "L",
-    "nr": "6",
-    "scope": "311/2 Gp.2"
-   },
-   {
-    "day": 3,
-    "module": 4,
-    "title": "Matematica aplicată",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "L",
-    "nr": "6",
-    "scope": "311/1 Gp.2"
-   },
-   {
-    "day": 4,
-    "module": 2,
-    "title": "Matematica aplicată",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.2"
-   },
-   {
-    "day": 4,
-    "module": 3,
-    "title": "Matematica aplicată",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.1"
-   },
-   {
-    "day": 4,
-    "module": 4,
-    "title": "Matematica aplicată",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "L",
-    "nr": "4",
-    "scope": "111 Gp.4"
-   }
-  ],
-  "E-53": [
-   {
-    "day": 2,
-    "module": 5,
-    "title": "Bazele supravegherii spațiului aerian",
-    "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "A",
-    "nr": "7",
-    "scope": "321/1 Gp.1"
-   },
-   {
-    "day": 4,
-    "module": 1,
-    "title": "Bazele supravegherii spațiului aerian",
-    "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "A",
-    "nr": "7",
     "scope": "321/1 Gp.2"
    },
    {
     "day": 4,
-    "module": 3,
-    "title": "Bazele supravegherii spațiului aerian",
-    "group": "AN II Rz. Electr. Gr.321/2",
-    "kind": "A",
-    "nr": "7",
-    "scope": "321/2"
+    "module": 1,
+    "title": "Semnale și circuite electronice în sistemele de artilerie și rachete antiaeriene",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "L",
+    "nr": "6",
+    "scope": "121 Gp.1"
+   },
+   {
+    "day": 4,
+    "module": 2,
+    "title": "Semnale și circuite electronice în sistemele de artilerie și rachete antiaeriene",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "L",
+    "nr": "6",
+    "scope": "121 Gp.2"
    }
   ],
-  "E-70": [],
-  "E-72": [
+  "E-40": [
    {
-    "day": 2,
-    "module": 3,
-    "title": "Bazele supravegherii spațiului aerian",
+    "day": 0,
+    "module": 2,
+    "title": "Antene și propagarea undelor electromagnetice",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "S",
+    "nr": "6",
+    "scope": "321/1"
+   },
+   {
+    "day": 0,
+    "module": 4,
+    "title": "Circuite electrice și sisteme de conversie electromecanică",
     "group": "AN II Radiolocaţie Gr.321/1",
     "kind": "C",
-    "nr": "11",
+    "nr": "13",
     "scope": "321"
    },
    {
-    "day": 2,
+    "day": 1,
+    "module": 1,
+    "title": "Construcția și funcționarea instalațiilor de RzEl III",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "kind": "C",
+    "nr": "11",
+    "scope": "331"
+   },
+   {
+    "day": 1,
+    "module": 3,
+    "title": "Antene și propagarea undelor electromagnetice",
+    "group": "AN II Rz. Electr. Gr.321/2",
+    "kind": "S",
+    "nr": "6",
+    "scope": "321/2"
+   },
+   {
+    "day": 1,
     "module": 4,
-    "title": "Engleză de specialitate I",
+    "title": "Circuite electrice și sisteme de conversie electromecanică",
     "group": "AN II Radiolocaţie Gr.321/1",
     "kind": "C",
-    "nr": "4",
+    "nr": "14",
     "scope": "321"
    },
    {
     "day": 3,
     "module": 1,
-    "title": "Etică și deontologie militară",
-    "group": "AN II Radiolocaţie Gr.321/1",
-    "kind": "C",
-    "nr": "11",
-    "scope": "321"
+    "title": "Bazele supravegherii spațiului aerian",
+    "group": "AN II Rz. Electr. Gr.321/2",
+    "kind": "S",
+    "nr": "6",
+    "scope": "321/2"
    },
    {
     "day": 3,
     "module": 2,
-    "title": "Etică și deontologie militară",
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "A",
+    "nr": "6",
+    "scope": "131 Gp.2"
+   },
+   {
+    "day": 3,
+    "module": 3,
+    "title": "Circuite electrice și sisteme de conversie electromecanică",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "S",
+    "nr": "6",
+    "scope": "321/1"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Circuite electrice și sisteme de conversie electromecanică",
+    "group": "AN II Rz. Electr. Gr.321/2",
+    "kind": "S",
+    "nr": "6",
+    "scope": "321/2"
+   },
+   {
+    "day": 4,
+    "module": 1,
+    "title": "Bazele supravegherii spațiului aerian",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "S",
+    "nr": "6",
+    "scope": "321/1"
+   },
+   {
+    "day": 4,
+    "module": 2,
+    "title": "Antene și propagarea undelor electromagnetice",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "C",
+    "nr": "11",
+    "scope": "321"
+   }
+  ],
+  "E-44": [
+   {
+    "day": 3,
+    "module": 2,
+    "title": "Informatică Aplicată",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "L",
+    "nr": "11",
+    "scope": "211/1 Gp.2"
+   },
+   {
+    "day": 3,
+    "module": 3,
+    "title": "Informatică Aplicată",
+    "group": "AN I Av.Nav./elicoptere Gr.211/2",
+    "kind": "L",
+    "nr": "11",
+    "scope": "211/2"
+   },
+   {
+    "day": 4,
+    "module": 1,
+    "title": "Informatică Aplicată",
+    "group": "AN I Info. Mil.UAV Gr.611",
+    "kind": "L",
+    "nr": "10",
+    "scope": "611 Gp.1"
+   },
+   {
+    "day": 4,
+    "module": 2,
+    "title": "Informatică Aplicată",
+    "group": "AN I CTA Gr.411",
+    "kind": "L",
+    "nr": "10",
+    "scope": "411"
+   },
+   {
+    "day": 4,
+    "module": 3,
+    "title": "Informatică Aplicată",
+    "group": "AN I Info. Mil.UAV Gr.611",
+    "kind": "L",
+    "nr": "10",
+    "scope": "611 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 4,
+    "title": "Informatică Aplicată",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "L",
+    "nr": "11",
+    "scope": "211/1 Gp.1"
+   }
+  ],
+  "E-45": [
+   {
+    "day": 0,
+    "module": 2,
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "C",
+    "nr": "6",
+    "scope": "131"
+   },
+   {
+    "day": 1,
+    "module": 1,
+    "title": "Informatică Aplicată",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "C",
+    "nr": "16",
+    "scope": "211"
+   },
+   {
+    "day": 1,
+    "module": 2,
+    "title": "Informatică Aplicată",
+    "group": "411 + 611",
+    "kind": "C",
+    "nr": "16",
+    "scope": "411+611"
+   },
+   {
+    "day": 1,
+    "module": 3,
+    "title": "Teoria tragerilor antiaeriene (art)",
     "group": "AN II Ra.Art.A.A. Gr.121",
     "kind": "C",
     "nr": "9",
     "scope": "121"
    },
    {
+    "day": 1,
+    "module": 4,
+    "title": "Elemente de drept. Drept internațional umanitar",
+    "group": "AN IV Av.Nav./avioane Gr.241/1",
+    "kind": "C",
+    "nr": "5",
+    "scope": "241"
+   },
+   {
+    "day": 2,
+    "module": 1,
+    "title": "Psihologia liderului",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "C",
+    "nr": "12",
+    "scope": "111"
+   },
+   {
+    "day": 2,
+    "module": 2,
+    "title": "Informatică Aplicată",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "C",
+    "nr": "17",
+    "scope": "211"
+   },
+   {
+    "day": 2,
+    "module": 3,
+    "title": "Limba engleză",
+    "group": "AN II UAV/UAS Gr.621",
+    "kind": "L",
+    "nr": "13",
+    "scope": "621 Gp.3"
+   },
+   {
+    "day": 2,
+    "module": 4,
+    "title": "EngTS III",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "C",
+    "nr": "6",
+    "scope": "131"
+   },
+   {
+    "day": 3,
+    "module": 1,
+    "title": "Elemente de drept. Drept internațional umanitar",
+    "group": "AN IV Av.Nav./avioane Gr.241/1",
+    "kind": "C",
+    "nr": "6",
+    "scope": "241"
+   },
+   {
     "day": 3,
     "module": 3,
-    "title": "Etică și deontologie militară",
+    "title": "Teoria tragerilor antiaeriene (art)",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "S",
+    "nr": "4",
+    "scope": "121"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Informatică Aplicată",
+    "group": "411 + 611",
+    "kind": "C",
+    "nr": "17",
+    "scope": "411+611"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Metode de cercetare științifică în domeniul securității naționale C12",
+    "group": "Master SdS an I",
+    "kind": "",
+    "nr": "",
+    "time": "16:00-17:30",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Metode de cercetare științifică în domeniul securității naționale P4",
+    "group": "Master SdS an I",
+    "kind": "",
+    "nr": "",
+    "time": "17:40-19:10",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Metode de cercetare științifică în domeniul securității naționale C13",
+    "group": "Master SdS an I",
+    "kind": "",
+    "nr": "",
+    "time": "08:00-09:30",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Metode de cercetare științifică în domeniul securității naționale C14",
+    "group": "Master SdS an I",
+    "kind": "",
+    "nr": "",
+    "time": "09:40-11:10",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Metode de cercetare științifică în domeniul securității naționale P5",
+    "group": "Master SdS an I",
+    "kind": "",
+    "nr": "",
+    "time": "11:20-12:50",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Metode de cercetare științifică în domeniul securității naționale P6",
+    "group": "Master SdS an I",
+    "kind": "",
+    "nr": "",
+    "time": "13:00-14:30",
+    "scope": "SdS an I"
+   }
+  ],
+  "E-46": [
+   {
+    "day": 0,
+    "module": 1,
+    "title": "Prelucrare numerică a semnalelor specifice de RDLC și RzEl",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "kind": "C",
+    "nr": "10",
+    "scope": "331"
+   },
+   {
+    "day": 0,
+    "module": 3,
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "kind": "A",
+    "nr": "4",
+    "scope": "331/2"
+   },
+   {
+    "day": 0,
+    "module": 4,
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Radiolocaţie Gr.331/1",
+    "kind": "A",
+    "nr": "4",
+    "scope": "331/1"
+   },
+   {
+    "day": 1,
+    "module": 2,
+    "title": "Semnale și circuite electronice pentru RDLC și RzEl",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "C",
+    "nr": "13",
+    "scope": "321"
+   },
+   {
+    "day": 1,
+    "module": 3,
+    "title": "Teoria comunicării și relații publice",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "S",
+    "nr": "5",
+    "scope": "321/1"
+   },
+   {
+    "day": 2,
+    "module": 1,
+    "title": "Bazele supravegherii spațiului aerian",
+    "group": "321/1 Gp.2 + 321/2",
+    "kind": "C",
+    "nr": "12",
+    "scope": "321/1 Gp.2+321/2"
+   },
+   {
+    "day": 2,
+    "module": 3,
+    "title": "Semnale și circuite electronice în sistemele de artilerie și rachete antiaeriene",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "C",
+    "nr": "13",
+    "scope": "121"
+   },
+   {
+    "day": 2,
+    "module": 4,
+    "title": "Studiu",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "",
+    "nr": "",
+    "scope": "311/2 Gp.2"
+   },
+   {
+    "day": 3,
+    "module": 2,
+    "title": "Studiu",
+    "group": "311/1 Gp.2 + 311/2",
+    "kind": "",
+    "nr": "",
+    "scope": "311/1 Gp.2+311/2"
+   },
+   {
+    "day": 3,
+    "module": 3,
+    "title": "Studiu",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "",
+    "nr": "",
+    "scope": "311/2"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Leadership I",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "S",
+    "nr": "2",
+    "scope": "131 Gp.2"
+   }
+  ],
+  "E-51": [
+   {
+    "day": 3,
+    "module": 2,
+    "title": "Fizica",
+    "group": "AN I Radiolocaţie Gr.311/1",
+    "kind": "L",
+    "nr": "6",
+    "scope": "311/1 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 3,
+    "title": "Fizica",
+    "group": "AN I Radiolocaţie Gr.311/1",
+    "kind": "L",
+    "nr": "6",
+    "scope": "311/1 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 2,
+    "title": "Fizica",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "5",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 4,
+    "module": 3,
+    "title": "Fizica",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "5",
+    "scope": "111 Gp.2"
+   }
+  ],
+  "E-52": [
+   {
+    "day": 0,
+    "module": 1,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "5",
+    "scope": "111 Gp.3"
+   },
+   {
+    "day": 0,
+    "module": 3,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "5",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 3,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "5",
+    "scope": "111 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 3,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "5",
+    "scope": "111 Gp.4"
+   }
+  ],
+  "E-53": [
+   {
+    "day": 1,
+    "module": 3,
+    "title": "Construcția și funcționarea instalațiilor de RzEl III",
+    "group": "331/2 + 331/3",
+    "kind": "S",
+    "nr": "4",
+    "scope": "331/2+331/3"
+   },
+   {
+    "day": 1,
+    "module": 4,
+    "title": "Construcția și funcționarea instalațiilor de RzEl III",
+    "group": "AN III Radiolocaţie Gr.331/1",
+    "kind": "S",
+    "nr": "4",
+    "scope": "331/1"
+   }
+  ],
+  "E-70": [],
+  "E-72": [
+   {
+    "day": 0,
+    "module": 1,
+    "title": "Teoria comunicării și relații publice",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "C",
+    "nr": "10",
+    "scope": "321"
+   },
+   {
+    "day": 0,
+    "module": 2,
+    "title": "Teoria comunicării și relații publice",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "C",
+    "nr": "9",
+    "scope": "121"
+   },
+   {
+    "day": 0,
+    "module": 3,
+    "title": "Teoria comunicării și relații publice",
     "group": "AN II Ra.Art.A.A. Gr.121",
     "kind": "C",
     "nr": "10",
     "scope": "121"
    },
    {
-    "day": 3,
-    "module": 4,
-    "title": "Metodologia cercetării științifice",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "day": 0,
+    "module": 6,
+    "title": "Sisteme aeriene autonome",
+    "group": "AN II Ra.Art.A.A. Gr.121",
     "kind": "C",
-    "nr": "4",
-    "scope": "331"
+    "nr": "14",
+    "scope": "121"
    },
    {
-    "day": 4,
+    "day": 1,
     "module": 1,
-    "title": "Fizica",
+    "title": "Matematica aplicată",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "C",
     "nr": "10",
     "scope": "111"
    },
    {
-    "day": 4,
+    "day": 1,
+    "module": 2,
+    "title": "Limba engleză",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "C",
+    "nr": "5",
+    "scope": "111"
+   },
+   {
+    "day": 1,
     "module": 3,
-    "title": "Leadership I",
+    "title": "Tactică de specialitate FA I",
     "group": "AN III Ra.Art.A.A./FA Gr.131",
     "kind": "C",
-    "nr": "4",
+    "nr": "9",
     "scope": "131"
+   },
+   {
+    "day": 1,
+    "module": 4,
+    "title": "Tactica armelor",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "C",
+    "nr": "12",
+    "scope": "131"
+   },
+   {
+    "day": 2,
+    "module": 1,
+    "title": "Fizica",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "C",
+    "nr": "9",
+    "scope": "311"
+   },
+   {
+    "day": 2,
+    "module": 2,
+    "title": "Fizica",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "C",
+    "nr": "10",
+    "scope": "311"
+   },
+   {
+    "day": 2,
+    "module": 3,
+    "title": "Istoria militară",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "C",
+    "nr": "7",
+    "scope": "311"
+   },
+   {
+    "day": 2,
+    "module": 5,
+    "title": "Sisteme aeriene autonome",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "C",
+    "nr": "16",
+    "scope": "121"
+   },
+   {
+    "day": 3,
+    "module": 1,
+    "title": "Fizica",
+    "group": "AN I REFA Gr.311/2",
+    "kind": "C",
+    "nr": "11",
+    "scope": "311"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "C",
+    "nr": "11",
+    "scope": "111"
+   },
+   {
+    "day": 4,
+    "module": 1,
+    "title": "Fizica",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "C",
+    "nr": "11",
+    "scope": "111"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "10",
+    "time": "16:00-17:30",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "C",
+    "nr": "10",
+    "time": "16:00-17:30",
+    "scope": "SSA an I"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "11",
+    "time": "17:40-19:10",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "C",
+    "nr": "11",
+    "time": "17:40-19:10",
+    "scope": "SSA an I"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "12",
+    "time": "08:00-09:30",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "C",
+    "nr": "12",
+    "time": "08:00-09:30",
+    "scope": "SSA an I"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "13",
+    "time": "09:40-11:10",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "C",
+    "nr": "13",
+    "time": "09:40-11:10",
+    "scope": "SSA an I"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "14",
+    "time": "11:20-12:50",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "C",
+    "nr": "14",
+    "time": "11:20-12:50",
+    "scope": "SSA an I"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "S",
+    "nr": "5",
+    "time": "13:00-14:30",
+    "scope": "SSA an I"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Leadership în Forțele Aeriene",
+    "group": "Master SSA an I",
+    "kind": "S",
+    "nr": "6",
+    "time": "14:40-16:10",
+    "scope": "SSA an I"
    }
   ],
   "E-73": [
    {
-    "day": 2,
+    "day": 1,
     "module": 1,
+    "title": "Leadership I",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "S",
+    "nr": "1",
+    "scope": "131 Gp.2"
+   },
+   {
+    "day": 1,
+    "module": 2,
+    "title": "Leadership I",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "S",
+    "nr": "1",
+    "scope": "131 Gp.1"
+   },
+   {
+    "day": 1,
+    "module": 3,
     "title": "Matematica aplicată",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "S",
-    "nr": "9",
+    "nr": "10",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 1,
+    "module": 4,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "S",
+    "nr": "10",
     "scope": "111 Gp.1"
    },
    {
     "day": 2,
     "module": 2,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "S",
+    "nr": "11",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 2,
+    "module": 3,
+    "title": "Matematica aplicată",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "S",
+    "nr": "11",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 1,
+    "title": "Istoria militară",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "S",
+    "nr": "6",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 4,
     "title": "Studiu",
-    "group": "AN I REFA Gr.311/2",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
     "kind": "",
     "nr": "",
-    "scope": "311/2"
-   },
-   {
-    "day": 2,
-    "module": 3,
-    "title": "Matematica aplicată",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "S",
-    "nr": "9",
-    "scope": "111 Gp.1"
-   },
-   {
-    "day": 4,
-    "module": 1,
-    "title": "Istoria militară",
-    "group": "AN I REFA Gr.311/2",
-    "kind": "S",
-    "nr": "5",
-    "scope": "311/2"
-   },
-   {
-    "day": 4,
-    "module": 2,
-    "title": "Istoria militară",
-    "group": "AN I Radiolocaţie Gr.311/1",
-    "kind": "S",
-    "nr": "5",
-    "scope": "311/1"
-   },
-   {
-    "day": 4,
-    "module": 3,
-    "title": "Etică și deontologie militară",
-    "group": "AN II Ra.Art.A.A. Gr.121",
-    "kind": "S",
-    "nr": "4",
-    "scope": "121"
+    "scope": "331/2"
    }
   ],
   "E-74": [
    {
-    "day": 2,
-    "module": 1,
-    "title": "Metodologia cercetării științifice",
-    "group": "AN III Ra.Art.A.A./FA Gr.131",
-    "kind": "A",
+    "day": 0,
+    "module": 2,
+    "title": "Limba engleză",
+    "group": "AN II UAV/UAS Gr.621",
+    "kind": "L",
+    "nr": "12",
+    "scope": "621 Gp.3"
+   },
+   {
+    "day": 0,
+    "module": 3,
+    "title": "Leadership I",
+    "group": "AN III Radiolocaţie Gr.331/1",
+    "kind": "S",
+    "nr": "2",
+    "scope": "331/1"
+   },
+   {
+    "day": 0,
+    "module": 4,
+    "title": "Leadership I",
+    "group": "331/2 + 331/3",
+    "kind": "S",
+    "nr": "2",
+    "scope": "331/2+331/3"
+   },
+   {
+    "day": 0,
+    "module": 5,
+    "title": "Teoria comunicării și relații publice",
+    "group": "AN II Rz. Electr. Gr.321/2",
+    "kind": "S",
     "nr": "5",
-    "scope": "131 Gp.3"
+    "scope": "321/2"
+   },
+   {
+    "day": 1,
+    "module": 1,
+    "title": "Limba engleză",
+    "group": "AN IV Av.Nav./avioane Gr.241/1",
+    "kind": "L",
+    "nr": "8",
+    "scope": "241/1 Gp.2"
    },
    {
     "day": 2,
     "module": 2,
-    "title": "Studiu",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "",
-    "nr": "",
-    "scope": "111 Gp.4"
+    "title": "Limba engleză",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "L",
+    "nr": "9",
+    "scope": "321/1 Gp.1"
    },
    {
     "day": 2,
     "module": 3,
-    "title": "Studiu",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "",
-    "nr": "",
-    "scope": "111 Gp.1"
+    "title": "Construcția și funcționarea instalațiilor de RzEl III",
+    "group": "AN III Radiolocaţie Gr.331/1",
+    "kind": "L",
+    "nr": "5",
+    "scope": "331/1"
    },
    {
     "day": 2,
-    "module": 4,
-    "title": "Metodologia cercetării științifice",
-    "group": "AN III Ra.Art.A.A./FA Gr.131",
-    "kind": "A",
-    "nr": "5",
-    "scope": "131 Gp.2"
+    "module": 5,
+    "title": "Limba engleză",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "L",
+    "nr": "10",
+    "scope": "321/1 Gp.1"
    },
    {
     "day": 3,
     "module": 1,
     "title": "Limba engleză",
-    "group": "AN II Meteorologie Gr.521",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "L",
+    "nr": "9",
+    "scope": "321/1 Gp.2"
+   },
+   {
+    "day": 3,
+    "module": 4,
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Rz.El. COM Gr.331/3",
+    "kind": "A",
+    "nr": "4",
+    "scope": "331/3"
+   },
+   {
+    "day": 3,
+    "module": 5,
+    "title": "Limba engleză",
+    "group": "AN II Radiolocaţie Gr.321/1",
+    "kind": "L",
+    "nr": "10",
+    "scope": "321/1 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 1,
+    "title": "Limba engleză",
+    "group": "AN II Rz. Electr. Gr.321/2",
+    "kind": "L",
+    "nr": "10",
+    "scope": "321/2"
+   },
+   {
+    "day": 4,
+    "module": 3,
+    "title": "Limba engleză",
+    "group": "AN I REFA Gr.311/2",
     "kind": "L",
     "nr": "11",
-    "scope": "521"
+    "scope": "311/2 Gp.2"
    },
    {
     "day": 4,
-    "module": 2,
-    "title": "Studiu",
+    "module": 4,
+    "title": "Limba engleză",
     "group": "AN I REFA Gr.311/2",
-    "kind": "",
-    "nr": "",
-    "scope": "311/2"
+    "kind": "L",
+    "nr": "11",
+    "scope": "311/2 Gp.1"
    },
    {
     "day": 4,
+    "module": 5,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "4",
+    "time": "16:00-17:30",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "4",
+    "time": "16:00-17:30",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "5",
+    "time": "17:40-19:10",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "5",
+    "time": "17:40-19:10",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "6",
+    "time": "08:00-09:30",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "6",
+    "time": "08:00-09:30",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "7",
+    "time": "09:40-11:10",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "7",
+    "time": "09:40-11:10",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Război Informațional",
+    "group": "Master SDS an II",
+    "kind": "C",
+    "nr": "4",
+    "time": "11:20-12:50",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Război Informațional",
+    "group": "Master SDS an II",
+    "kind": "C",
+    "nr": "5",
+    "time": "13:00-14:30",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Război Informațional",
+    "group": "Master SDS an II",
+    "kind": "C",
+    "nr": "6",
+    "time": "14:40-16:10",
+    "scope": "SDS an II"
+   }
+  ],
+  "E-77": [
+   {
+    "day": 0,
     "module": 3,
     "title": "Limba engleză",
     "group": "AN II Radiolocaţie Gr.321/1",
     "kind": "L",
     "nr": "8",
-    "scope": "321/1 Gp.2"
-   }
-  ],
-  "E-77": [
+    "scope": "321/1 Gp.1"
+   },
    {
-    "day": 2,
+    "day": 0,
+    "module": 4,
+    "title": "Limba engleză",
+    "group": "AN II UAV/UAS Gr.621",
+    "kind": "L",
+    "nr": "12",
+    "scope": "621 Gp.4"
+   },
+   {
+    "day": 1,
     "module": 1,
     "title": "Limba engleză",
-    "group": "AN II Rz. Electr. Gr.321/2",
+    "group": "AN I Radiolocaţie Gr.311/1",
     "kind": "L",
-    "nr": "8",
-    "scope": "321/2"
+    "nr": "11",
+    "scope": "311/1 Gp.1"
+   },
+   {
+    "day": 1,
+    "module": 4,
+    "title": "Limba engleză",
+    "group": "AN II UAV/UAS Gr.621",
+    "kind": "L",
+    "nr": "12",
+    "scope": "621 Gp.3"
    },
    {
     "day": 2,
-    "module": 2,
-    "title": "Limba engleză",
-    "group": "231 Gp.2 + 231",
+    "module": 1,
+    "title": "Elemente de drept. Drept internațional umanitar",
+    "group": "AN IV Av.Nav./avioane Gr.241/1",
     "kind": "L",
-    "nr": "6",
-    "scope": "231 Gp.2+231"
+    "nr": "5",
+    "scope": "241/1 Gp.2"
    },
    {
     "day": 2,
     "module": 3,
-    "title": "Limba engleză",
-    "group": "AN III Av.Nav./avioane Gr.231",
+    "title": "Elemente de drept. Drept internațional umanitar",
+    "group": "AN IV Av.Nav./elic. Gr.241/2",
     "kind": "L",
-    "nr": "6",
-    "scope": "231 Gp.1"
+    "nr": "5",
+    "scope": "241/2"
    },
    {
     "day": 2,
     "module": 4,
-    "title": "Securitate militară",
+    "title": "Elemente de drept. Drept internațional umanitar",
+    "group": "AN IV Av.Nav./avioane Gr.241/1",
+    "kind": "L",
+    "nr": "5",
+    "scope": "241/1 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 1,
+    "title": "Psihologia liderului",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "S",
-    "nr": "5",
+    "nr": "11",
     "scope": "111 Gp.1"
    },
    {
     "day": 3,
     "module": 2,
+    "title": "Istoria militară",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "S",
+    "nr": "6",
+    "scope": "111 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 3,
     "title": "Psihologia liderului",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "S",
-    "nr": "10",
+    "nr": "11",
     "scope": "111 Gp.1"
    },
    {
     "day": 4,
     "module": 1,
-    "title": "Limba engleză",
-    "group": "AN II Rz. Electr. Gr.321/2",
-    "kind": "L",
-    "nr": "8",
-    "scope": "321/2"
-   },
-   {
-    "day": 4,
-    "module": 2,
-    "title": "Securitate militară",
-    "group": "AN I Info. Mil.UAV Gr.611",
+    "title": "Leadership I",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
     "kind": "S",
-    "nr": "5",
-    "scope": "611"
-   },
-   {
-    "day": 4,
-    "module": 3,
-    "title": "Securitate militară",
-    "group": "AN I CTA Gr.411",
-    "kind": "S",
-    "nr": "5",
-    "scope": "411"
-   },
-   {
-    "day": 4,
-    "module": 4,
-    "title": "Psihologia liderului",
-    "group": "AN I Ra.Art.A.A. Gr.111",
-    "kind": "S",
-    "nr": "10",
-    "scope": "111 Gp.1"
+    "nr": "2",
+    "scope": "131 Gp.1"
    }
   ],
   "E-78": [
    {
-    "day": 2,
+    "day": 0,
     "module": 1,
-    "title": "EngTS III",
-    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "title": "Limba engleză",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "L",
+    "nr": "9",
+    "scope": "211/1 Gp.2"
+   },
+   {
+    "day": 0,
+    "module": 3,
+    "title": "Limba engleză V",
+    "group": "AN III Rz.El. COM Gr.331/3",
     "kind": "L",
     "nr": "10",
+    "scope": "331/3"
+   },
+   {
+    "day": 0,
+    "module": 4,
+    "title": "Limba engleză",
+    "group": "AN I Av.Nav./avioane Gr.211/1",
+    "kind": "L",
+    "nr": "9",
+    "scope": "211/1 Gp.1"
+   },
+   {
+    "day": 1,
+    "module": 2,
+    "title": "Limba engleză V",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "kind": "L",
+    "nr": "10",
+    "scope": "331/2"
+   },
+   {
+    "day": 2,
+    "module": 1,
+    "title": "Limba engleză",
+    "group": "AN I CTA Gr.411",
+    "kind": "L",
+    "nr": "12",
+    "scope": "411"
+   },
+   {
+    "day": 2,
+    "module": 2,
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "A",
+    "nr": "6",
     "scope": "131 Gp.1"
    },
    {
     "day": 2,
     "module": 3,
-    "title": "Limba engleză",
-    "group": "AN I CTA Gr.411",
-    "kind": "L",
-    "nr": "11",
-    "scope": "411"
+    "title": "Metodologia cercetării științifice",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "kind": "A",
+    "nr": "6",
+    "scope": "131 Gp.3"
    },
    {
-    "day": 2,
-    "module": 4,
-    "title": "EngTS III",
-    "group": "AN III Ra.Art.A.A./FA Gr.131",
+    "day": 3,
+    "module": 1,
+    "title": "Limba engleză",
+    "group": "AN I Info. Mil.UAV Gr.611",
     "kind": "L",
-    "nr": "10",
-    "scope": "131 Gp.3"
+    "nr": "12",
+    "scope": "611 Gp.1"
    },
    {
     "day": 3,
@@ -1076,138 +1838,201 @@
     "title": "Limba engleză",
     "group": "AN I Info. Mil.UAV Gr.611",
     "kind": "L",
-    "nr": "11",
+    "nr": "12",
     "scope": "611 Gp.2"
    },
    {
     "day": 3,
     "module": 3,
-    "title": "Limba engleză",
-    "group": "AN I Info. Mil.UAV Gr.611",
+    "title": "Limba engleză V",
+    "group": "AN III Radiolocaţie Gr.331/1",
     "kind": "L",
-    "nr": "11",
-    "scope": "611 Gp.1"
+    "nr": "10",
+    "scope": "331/1"
    },
    {
     "day": 4,
-    "module": 1,
+    "module": 2,
     "title": "EngTS III",
     "group": "AN III Ra.Art.A.A./FA Gr.131",
     "kind": "L",
-    "nr": "10",
+    "nr": "11",
     "scope": "131 Gp.2"
    },
    {
     "day": 4,
-    "module": 2,
-    "title": "Limba engleză V",
-    "group": "AN III Rz.El. COM Gr.331/3",
-    "kind": "L",
-    "nr": "9",
-    "scope": "331/3"
-   },
-   {
-    "day": 4,
     "module": 3,
-    "title": "Limba engleză V",
-    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "title": "EngTS III",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
     "kind": "L",
-    "nr": "9",
-    "scope": "331/2"
+    "nr": "11",
+    "scope": "131 Gp.3"
    },
    {
     "day": 4,
     "module": 4,
-    "title": "Limba engleză V",
-    "group": "AN III Radiolocaţie Gr.331/1",
+    "title": "EngTS III",
+    "group": "AN III Ra.Art.A.A./FA Gr.131",
     "kind": "L",
-    "nr": "9",
-    "scope": "331/1"
+    "nr": "11",
+    "scope": "131 Gp.1"
    }
   ],
   "E-79": [
    {
-    "day": 2,
+    "day": 0,
     "module": 1,
+    "title": "Limba engleză",
+    "group": "AN III CTA Gr.431/1",
+    "kind": "L",
+    "nr": "12",
+    "scope": "431/1"
+   },
+   {
+    "day": 0,
+    "module": 1,
+    "title": "Limba engleză",
+    "group": "AN III Meteorologie Gr.531",
+    "kind": "L",
+    "nr": "12",
+    "scope": "531"
+   },
+   {
+    "day": 0,
+    "module": 2,
+    "title": "Limba engleză",
+    "group": "AN III Av.Nav./avioane Gr.231",
+    "kind": "L",
+    "nr": "7",
+    "scope": "231 Gp.1"
+   },
+   {
+    "day": 0,
+    "module": 4,
     "title": "Limba engleză",
     "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "L",
-    "nr": "8",
+    "nr": "9",
     "scope": "111 Gp.2"
+   },
+   {
+    "day": 1,
+    "module": 1,
+    "title": "Limba engleză",
+    "group": "AN III UAV/UAS Gr.631",
+    "kind": "L",
+    "nr": "12",
+    "scope": "631 Gp.4"
+   },
+   {
+    "day": 1,
+    "module": 2,
+    "title": "Limba engleză",
+    "group": "AN I Radiolocaţie Gr.311/1",
+    "kind": "L",
+    "nr": "11",
+    "scope": "311/1 Gp.2"
+   },
+   {
+    "day": 1,
+    "module": 3,
+    "title": "Limba engleză",
+    "group": "231 Gp.2 + 231",
+    "kind": "L",
+    "nr": "7",
+    "scope": "231 Gp.2+231"
+   },
+   {
+    "day": 2,
+    "module": 2,
+    "title": "Construcția și funcționarea instalațiilor de RzEl III",
+    "group": "AN III Rz. El. Av.Ap.A.A. Gr.331/2",
+    "kind": "L",
+    "nr": "5",
+    "scope": "331/2"
+   },
+   {
+    "day": 2,
+    "module": 3,
+    "title": "Limba engleză",
+    "group": "AN III UAV/UAS Gr.631",
+    "kind": "L",
+    "nr": "12",
+    "scope": "631 Gp.3"
    },
    {
     "day": 2,
     "module": 4,
     "title": "Limba engleză",
-    "group": "AN I Ra.Art.A.A. Gr.111",
+    "group": "AN III Av.Nav./avioane Gr.231",
     "kind": "L",
     "nr": "8",
+    "scope": "231 Gp.1"
+   },
+   {
+    "day": 3,
+    "module": 2,
+    "title": "Limba engleză",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "9",
+    "scope": "111 Gp.4"
+   },
+   {
+    "day": 3,
+    "module": 3,
+    "title": "Limba engleză",
+    "group": "AN I Ra.Art.A.A. Gr.111",
+    "kind": "L",
+    "nr": "9",
     "scope": "111 Gp.1"
    },
    {
     "day": 3,
-    "module": 1,
-    "title": "Limba engleză",
-    "group": "AN III UAV/UAS Gr.631",
-    "kind": "L",
-    "nr": "11",
-    "scope": "631 Gp.3"
-   },
-   {
-    "day": 3,
-    "module": 2,
-    "title": "Limba engleză",
-    "group": "AN III UAV/UAS Gr.631",
-    "kind": "L",
-    "nr": "11",
-    "scope": "631 Gp.4"
-   },
-   {
-    "day": 3,
-    "module": 3,
+    "module": 4,
     "title": "Limba engleză",
     "group": "AN III Av.nenav. Gr.231/2",
     "kind": "L",
-    "nr": "11",
+    "nr": "12",
     "scope": "231/2"
    },
    {
-    "day": 4,
-    "module": 1,
+    "day": 3,
+    "module": 5,
     "title": "Limba engleză",
-    "group": "AN III CTA Gr.431/1",
+    "group": "AN I Ra.Art.A.A. Gr.111",
     "kind": "L",
-    "nr": "11",
-    "scope": "431/1"
-   },
-   {
-    "day": 4,
-    "module": 1,
-    "title": "Limba engleză",
-    "group": "AN III Meteorologie Gr.531",
-    "kind": "L",
-    "nr": "11",
-    "scope": "531"
+    "nr": "9",
+    "scope": "111 Gp.3"
    },
    {
     "day": 4,
     "module": 2,
     "title": "Limba engleză",
-    "group": "AN I Ra.Art.A.A. Gr.111",
+    "group": "231 Gp.2 + 231",
     "kind": "L",
     "nr": "8",
-    "scope": "111 Gp.4"
+    "scope": "231 Gp.2+231"
    },
    {
     "day": 4,
     "module": 3,
-    "title": "Limba engleză",
-    "group": "AN I Ra.Art.A.A. Gr.111",
+    "title": "Engleză de specialitate I",
+    "group": "AN II Ra.Art.A.A. Gr.121",
     "kind": "L",
-    "nr": "8",
-    "scope": "111 Gp.3"
+    "nr": "12",
+    "scope": "121 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 4,
+    "title": "Engleză de specialitate I",
+    "group": "AN II Ra.Art.A.A. Gr.121",
+    "kind": "L",
+    "nr": "12",
+    "scope": "121 Gp.1"
    }
   ]
  },
- "generated": "2026-11-28T13:00+02:00"
+ "generated": "2026-12-05T11:00+02:00"
 }
