@@ -10,7 +10,8 @@
   "Marți",
   "Miercuri",
   "Joi",
-  "Vineri"
+  "Vineri",
+  "Sâmbătă"
  ],
  "slots": [
   {
@@ -386,6 +387,16 @@
     "kind": "S",
     "nr": "6",
     "scope": "131 Gp.1"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Sisteme decizionale suport pentru securitate Vasilescu",
+    "group": "Master MSLFA an II",
+    "kind": "",
+    "nr": "",
+    "time": "17:40-19:10",
+    "scope": "MSLFA an II"
    }
   ],
   "E-37": [],
@@ -545,6 +556,96 @@
     "kind": "A",
     "nr": "4",
     "scope": "331/2"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "P",
+    "nr": "4",
+    "time": "16:00-17:30",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "P",
+    "nr": "4",
+    "time": "17:40-19:10",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "13",
+    "time": "08:00-09:30",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "C",
+    "nr": "13",
+    "time": "08:00-09:30",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master MSLFA an I",
+    "kind": "C",
+    "nr": "14",
+    "time": "09:40-11:10",
+    "scope": "MSLFA an I"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "C",
+    "nr": "14",
+    "time": "09:40-11:10",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "L",
+    "nr": "4",
+    "time": "11:20-12:50",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "P",
+    "nr": "5",
+    "time": "13:00-14:30",
+    "scope": "SdS an I"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Sisteme fixe şi mobile de comunicaţii",
+    "group": "Master SdS an I",
+    "kind": "P",
+    "nr": "5",
+    "time": "14:40-16:10",
+    "scope": "SdS an I"
    }
   ],
   "E-44": [
@@ -1090,6 +1191,46 @@
     "kind": "C",
     "nr": "12",
     "scope": "111"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "3",
+    "time": "08:00-09:30",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "3",
+    "time": "09:40-11:10",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "4",
+    "time": "11:20-12:50",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Managementul sistemelor informatice",
+    "group": "Master SDS an II",
+    "kind": "P",
+    "nr": "4",
+    "time": "13:00-14:30",
+    "scope": "SDS an II"
    }
   ],
   "E-73": [
@@ -1301,6 +1442,126 @@
     "kind": "L",
     "nr": "12",
     "scope": "321/1 Gp.2"
+   },
+   {
+    "day": 4,
+    "module": 5,
+    "title": "Război Informațional",
+    "group": "Master SDS an II",
+    "kind": "C",
+    "nr": "11",
+    "time": "16:00-17:30",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 4,
+    "module": 6,
+    "title": "Război Informațional",
+    "group": "Master SDS an II",
+    "kind": "C",
+    "nr": "12",
+    "time": "17:40-19:10",
+    "scope": "SDS an II"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "10",
+    "time": "08:00-09:30",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 1,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "10",
+    "time": "08:00-09:30",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "11",
+    "time": "09:40-11:10",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 2,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "11",
+    "time": "09:40-11:10",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "12",
+    "time": "11:20-12:50",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 3,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "12",
+    "time": "11:20-12:50",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "13",
+    "time": "13:00-14:30",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Război Informațional",
+    "group": "Master MSLFA an II",
+    "kind": "C",
+    "nr": "14",
+    "time": "14:40-16:10",
+    "scope": "MSLFA an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "13",
+    "time": "13:00-14:30",
+    "scope": "SSA an II"
+   },
+   {
+    "day": 5,
+    "module": 4,
+    "title": "Război Informațional",
+    "group": "Master SSA an II",
+    "kind": "C",
+    "nr": "14",
+    "time": "14:40-16:10",
+    "scope": "SSA an II"
    }
   ],
   "E-77": [
@@ -1616,5 +1877,5 @@
    }
   ]
  },
- "generated": "2026-12-11T16:00+02:00"
+ "generated": "2026-12-13T05:00+02:00"
 }
