@@ -80,6 +80,15 @@
   #greet.anulnou .title { font-size: 132px; }
   #greet.anulnou .text { margin-top: 18px; }
   #greet.anulnou .star { display: none; }
+  /* anunț neutru: orarul publicat e al unei săptămâni încheiate */
+  #greet .date { display: none; color: var(--cyan); font-size: 40px; font-weight: 600; margin-bottom: 34px; }
+  #greet.pauza .bg { background: radial-gradient(1200px 700px at 50% 42%, #1e293b 0%, #0f172a 65%, #0b1120 100%); }
+  #greet.pauza .star { display: none; }
+  #greet.pauza .date { display: block; }
+  #greet.pauza .title { font-size: 96px; font-style: normal; line-height: 1.2; white-space: pre-line; letter-spacing: 0;
+    text-shadow: 0 4px 0 rgba(0,0,0,.25); }
+  #greet.pauza .text { font-size: 44px; color: #cbd5e1; margin-top: 44px; }
+  #greet.pauza .sign { margin-top: 48px; }
   /* ninsoare */
   #greet .flake { position: absolute; top: -20px; border-radius: 50%; background: #fff; will-change: transform;
     animation: fall linear infinite; }
@@ -111,7 +120,7 @@
   <div id="greet"><div class="bg"></div><div class="fx" id="fx"></div>
     <div class="box"><svg class="star" viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#fbbf24"
       points="50,4 61,36 96,36 68,57 78,92 50,71 22,92 32,57 4,36 39,36"/></svg>
-      <div class="title" id="g-title"></div><div class="year" id="g-year"></div>
+      <div class="date" id="g-date"></div><div class="title" id="g-title"></div><div class="year" id="g-year"></div>
       <div class="text" id="g-text"></div><div class="sign" id="g-sign"></div></div></div>
   <footer><span id="upd"></span><span class="dots" id="dots"></span></footer>
   <div id="msg"></div>
@@ -136,6 +145,11 @@
     { from: "2026-12-28", to: "2027-01-04", theme: "anulnou", title: "La mulți ani!", year: "2027",
       text: "Un an nou cu sănătate, împliniri și cer senin", sign: SIGN },
   ];
+  // Anunț afișat când orarul publicat este al unei săptămâni deja încheiate (vacanță fără urare sau
+  // orar nou încă neîncărcat): mai bine un ecran neutru decât un orar vechi arătat ca actual.
+  // Probă: ?azi=2027-01-05
+  const NOTICE = { theme: "pauza", title: "Orarul săptămânii\nnu este afișat momentan",
+    text: "Ocuparea sălilor va apărea aici după publicarea orarului.", sign: SIGN };
   const pad = n => String(n).padStart(2, "0");
   const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
   function nowDate() {
@@ -145,6 +159,12 @@
       return new Date(y, m - 1, d, now.getHours(), now.getMinutes(), now.getSeconds());
     }
     return now;
+  }
+  function staleNow() {
+    // săptămâna din datele publicate s-a încheiat (azi e după duminica ei)
+    if (!data || !data.week || !data.week.start) return false;
+    const s = new Date(data.week.start + "T00:00:00");
+    return iso(nowDate()) > iso(new Date(s.getFullYear(), s.getMonth(), s.getDate() + 6));
   }
   function greetingNow() {
     const today = iso(nowDate());
@@ -230,6 +250,10 @@
   }
   function renderGreeting(g) {
     document.getElementById("stage").classList.add("greeting");
+    if (g.theme === "pauza") {                      // data zilei, reîmprospătată la fiecare trecere
+      const d = nowDate().toLocaleDateString("ro-RO", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+      document.getElementById("g-date").textContent = d.charAt(0).toUpperCase() + d.slice(1);
+    }
     const key = g.theme + "|" + g.title;
     if (greetShown === key) return;                 // deja pe ecran: nu repornim animațiile
     greetShown = key;
@@ -239,7 +263,7 @@
     document.getElementById("g-year").style.display = g.year ? "" : "none";
     document.getElementById("g-text").textContent = g.text || "";
     document.getElementById("g-sign").textContent = g.sign || "";
-    document.getElementById("fx").innerHTML = g.theme === "anulnou" ? fxAnulNou() : fxCraciun();
+    document.getElementById("fx").innerHTML = g.theme === "anulnou" ? fxAnulNou() : g.theme === "craciun" ? fxCraciun() : "";
     document.getElementById("msg").style.display = "none";
   }
   function hideGreeting() {
@@ -250,7 +274,7 @@
   }
 
   function render() {
-    const greet = greetingNow();
+    const greet = greetingNow() || (staleNow() ? NOTICE : null);
     if (greet) { renderGreeting(greet); return; }
     hideGreeting();
     if (!data) { showMsg("Orarul nu poate fi încărcat momentan."); return; }
