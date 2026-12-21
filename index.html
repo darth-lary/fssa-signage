@@ -56,6 +56,51 @@
   .dots span.on { background: var(--gold); }
   #msg { position: absolute; inset: 0; display: none; align-items: center; justify-content: center;
     color: var(--muted); font-size: 28px; }
+
+  /* ---- Urări de sărbători, afișate în locul orarului (vezi GREETINGS din script) ---- */
+  #greet { display: none; }
+  #stage.greeting .week, #stage.greeting #room, #stage.greeting #grid, #stage.greeting footer { display: none; }
+  #stage.greeting header { padding: 16px 0 14px; position: relative; z-index: 2; }
+  #stage.greeting #greet { display: block; flex: 1; position: relative; overflow: hidden; }
+  #greet .bg { position: absolute; inset: 0; }
+  #greet.craciun .bg { background: radial-gradient(1200px 700px at 50% 38%, #1e3a5f 0%, #0f172a 62%, #0b1120 100%); }
+  #greet.anulnou .bg { background: radial-gradient(1100px 650px at 50% 42%, #2a2350 0%, #0f172a 60%, #080d1a 100%); }
+  #greet .fx { position: absolute; inset: 0; pointer-events: none; }
+  #greet .box { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; text-align: center; padding: 0 240px 70px; z-index: 1; }
+  #greet .star { width: 120px; height: 120px; margin-bottom: 8px; filter: drop-shadow(0 0 22px rgba(251,191,36,.55)); }
+  #greet .title { font-family: "DejaVu Serif", Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700;
+    color: var(--gold); font-size: 168px; line-height: 1.08; letter-spacing: 1px;
+    text-shadow: 0 0 34px rgba(251,191,36,.35), 0 6px 0 rgba(0,0,0,.25); }
+  #greet .year { font-family: "DejaVu Serif", Georgia, serif; font-weight: 700; font-size: 250px; line-height: 1;
+    margin-top: 4px; color: #fde68a; letter-spacing: 12px;
+    text-shadow: 0 0 46px rgba(56,189,248,.45), 0 0 14px rgba(251,191,36,.6), 0 8px 0 rgba(0,0,0,.3); }
+  #greet .text { color: var(--text); font-size: 50px; line-height: 1.3; margin-top: 30px; max-width: 1700px; white-space: pre-line; }
+  #greet .sign { color: var(--cyan); font-size: 34px; margin-top: 34px; letter-spacing: .5px; }
+  #greet.anulnou .title { font-size: 132px; }
+  #greet.anulnou .text { margin-top: 18px; }
+  #greet.anulnou .star { display: none; }
+  /* ninsoare */
+  #greet .flake { position: absolute; top: -20px; border-radius: 50%; background: #fff; will-change: transform;
+    animation: fall linear infinite; }
+  @keyframes fall { from { transform: translate3d(0, -30px, 0); } to { transform: translate3d(var(--dx), 1060px, 0); } }
+  /* zăpadă și brazi, jos */
+  #greet .ground { position: absolute; left: -5%; right: -5%; bottom: -150px; height: 300px; border-radius: 50%;
+    background: radial-gradient(ellipse at 50% 0%, #e2e8f0 0%, #cbd5e1 45%, #94a3b8 100%); opacity: .95; }
+  #greet .tree { position: absolute; bottom: 50px; width: 250px; height: 430px; }
+  #greet .tree.l { left: 70px; }
+  #greet .tree.r { right: 70px; }
+  #greet .tree.s { width: 150px; height: 258px; bottom: 60px; opacity: .85; }
+  #greet .tree.s.l { left: 320px; }
+  #greet .tree.s.r { right: 320px; }
+  #greet .bulb { animation: twinkle 2.4s ease-in-out infinite; }
+  @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+  /* Anul Nou: stele și artificii */
+  #greet .spark { position: absolute; border-radius: 50%; animation: twinkle ease-in-out infinite; }
+  #greet .fw { position: absolute; width: 380px; height: 380px; margin: -190px 0 0 -190px; opacity: 0;
+    animation: burst 4.8s ease-out infinite; }
+  @keyframes burst { 0% { transform: scale(.08); opacity: 0; } 8% { opacity: 1; } 55% { transform: scale(1); opacity: .9; }
+    100% { transform: scale(1.12); opacity: 0; } }
 </style>
 </head>
 <body>
@@ -63,6 +108,11 @@
   <header><h1 id="fac">FACULTATEA DE SISTEME DE SECURITATE AERIANĂ — Brașov</h1><div class="week" id="week"></div></header>
   <div class="room-title" id="room"></div>
   <table id="grid"><thead></thead><tbody></tbody></table>
+  <div id="greet"><div class="bg"></div><div class="fx" id="fx"></div>
+    <div class="box"><svg class="star" viewBox="0 0 100 100" aria-hidden="true"><polygon fill="#fbbf24"
+      points="50,4 61,36 96,36 68,57 78,92 50,71 22,92 32,57 4,36 39,36"/></svg>
+      <div class="title" id="g-title"></div><div class="year" id="g-year"></div>
+      <div class="text" id="g-text"></div><div class="sign" id="g-sign"></div></div></div>
   <footer><span id="upd"></span><span class="dots" id="dots"></span></footer>
   <div id="msg"></div>
 </div>
@@ -75,6 +125,38 @@
   const EMPTY_SECONDS = Math.max(2, parseInt(qs.get("tg") || "4", 10));
   const REFRESH_MIN = 10;
   let data = null, idx = 0, timer = null;
+
+  // Urări afișate în locul orarului, pe zile (capetele incluse). În aceste zile orarul apare totuși dacă
+  // datele publicate sunt chiar ale săptămânii în curs (ex. pe 4 ianuarie, dacă orarul 04–08.01 e încărcat).
+  // Probă pentru o zi anume: ?azi=2026-12-24
+  const SIGN = "Facultatea de Sisteme de Securitate Aeriană";
+  const GREETINGS = [
+    { from: "2026-12-21", to: "2026-12-27", theme: "craciun", title: "Crăciun fericit!",
+      text: "Sărbători liniștite și pline de bucurie,\nalături de cei dragi", sign: SIGN },
+    { from: "2026-12-28", to: "2027-01-04", theme: "anulnou", title: "La mulți ani!", year: "2027",
+      text: "Un an nou cu sănătate, împliniri și cer senin", sign: SIGN },
+  ];
+  const pad = n => String(n).padStart(2, "0");
+  const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  function nowDate() {
+    const now = new Date(), t = qs.get("azi");
+    if (t && /^\d{4}-\d{2}-\d{2}$/.test(t)) {
+      const [y, m, d] = t.split("-").map(Number);
+      return new Date(y, m - 1, d, now.getHours(), now.getMinutes(), now.getSeconds());
+    }
+    return now;
+  }
+  function greetingNow() {
+    const today = iso(nowDate());
+    const g = GREETINGS.find(g => today >= g.from && today <= g.to);
+    if (!g) return null;
+    if (data && data.week && data.week.start) {
+      const s = new Date(data.week.start + "T00:00:00");
+      const e = new Date(s.getFullYear(), s.getMonth(), s.getDate() + 6);
+      if (today >= data.week.start && today <= iso(e)) return null;     // orarul săptămânii în curs există
+    }
+    return g;
+  }
 
   function fit() {
     const s = Math.min(innerWidth / 1920, innerHeight / 1080);
@@ -90,7 +172,7 @@
 
   function nowPos() {
     // ziua (0 = luni) și modulul curent, doar dacă azi e în săptămâna afișată
-    const now = new Date();
+    const now = nowDate();
     const start = new Date(data.week.start + "T00:00:00");
     const day = Math.floor((now - start) / 86400000);
     if (day < 0 || day >= data.days.length) return { day: -1, module: -1 };
@@ -100,7 +182,78 @@
     return { day, module };
   }
 
+  // ---- urările
+  let greetShown = "";
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const TREE = (cls) => `<svg class="tree ${cls}" viewBox="0 0 250 430" aria-hidden="true">
+    <rect x="110" y="372" width="30" height="58" fill="#5b3a1e"/>
+    <polygon points="125,118 232,378 18,378" fill="#14532d"/><polygon points="125,62 206,268 44,268" fill="#166534"/>
+    <polygon points="125,22 180,160 70,160" fill="#15803d"/>
+    <polygon points="125,0 131,16 148,16 134,26 139,43 125,33 111,43 116,26 102,16 119,16" fill="#fbbf24"/>
+    ${[[98,128,"#fbbf24",0],[150,140,"#38bdf8",.5],[84,212,"#f87171",.9],[128,232,"#fbbf24",1.3],[170,222,"#38bdf8",.3],
+       [70,318,"#38bdf8",.7],[112,338,"#f87171",1.6],[158,322,"#fbbf24",1.1],[198,346,"#f87171",.2]]
+      .map(([x, y, c, d]) => `<circle class="bulb" cx="${x}" cy="${y}" r="7" fill="${c}" style="animation-delay:-${d}s"/>`).join("")}</svg>`;
+  function fxCraciun() {
+    let h = "";
+    for (let i = 0; i < 70; i++) {
+      const size = rnd(4, 11);
+      h += `<span class="flake" style="left:${rnd(0, 100).toFixed(1)}%;width:${size.toFixed(1)}px;height:${size.toFixed(1)}px;` +
+           `opacity:${rnd(.35, .95).toFixed(2)};--dx:${rnd(-90, 90).toFixed(0)}px;animation-duration:${rnd(9, 20).toFixed(1)}s;` +
+           `animation-delay:-${rnd(0, 20).toFixed(1)}s"></span>`;
+    }
+    return h + `<div class="ground"></div>` + TREE("l") + TREE("r") + TREE("s l") + TREE("s r");
+  }
+  function fxAnulNou() {
+    const cols = ["#fbbf24", "#38bdf8", "#f1f5f9", "#f87171", "#a78bfa"];
+    let h = "";
+    for (let i = 0; i < 90; i++) {
+      const size = rnd(2, 6);
+      h += `<span class="spark" style="left:${rnd(0, 100).toFixed(1)}%;top:${rnd(0, 100).toFixed(1)}%;width:${size.toFixed(1)}px;` +
+           `height:${size.toFixed(1)}px;background:${cols[i % 3]};animation-duration:${rnd(1.8, 4.5).toFixed(1)}s;` +
+           `animation-delay:-${rnd(0, 4).toFixed(1)}s"></span>`;
+    }
+    const spots = [[11, 24], [89, 22], [30, 94], [70, 94], [50, 8], [6, 78], [94, 76]];
+    spots.forEach(([x, y], i) => {
+      const c = cols[i % cols.length];
+      let rays = "";
+      for (let k = 0; k < 18; k++) {
+        const a = k * 20 * Math.PI / 180, r1 = k % 2 ? 60 : 40, r2 = k % 2 ? 150 : 185;
+        rays += `<line x1="${(190 + r1 * Math.cos(a)).toFixed(1)}" y1="${(190 + r1 * Math.sin(a)).toFixed(1)}" ` +
+                `x2="${(190 + r2 * Math.cos(a)).toFixed(1)}" y2="${(190 + r2 * Math.sin(a)).toFixed(1)}"/>` +
+                `<circle cx="${(190 + r2 * Math.cos(a)).toFixed(1)}" cy="${(190 + r2 * Math.sin(a)).toFixed(1)}" r="5" fill="${c}" stroke="none"/>`;
+      }
+      h += `<svg class="fw" viewBox="0 0 380 380" style="left:${x}%;top:${y}%;animation-delay:-${(i * 0.7).toFixed(1)}s;` +
+           `animation-duration:${(4.2 + (i % 3) * 0.6).toFixed(1)}s" stroke="${c}" stroke-width="4" stroke-linecap="round" ` +
+           `fill="none" aria-hidden="true">${rays}</svg>`;
+    });
+    return h;
+  }
+  function renderGreeting(g) {
+    document.getElementById("stage").classList.add("greeting");
+    const key = g.theme + "|" + g.title;
+    if (greetShown === key) return;                 // deja pe ecran: nu repornim animațiile
+    greetShown = key;
+    document.getElementById("greet").className = g.theme;
+    document.getElementById("g-title").textContent = g.title;
+    document.getElementById("g-year").textContent = g.year || "";
+    document.getElementById("g-year").style.display = g.year ? "" : "none";
+    document.getElementById("g-text").textContent = g.text || "";
+    document.getElementById("g-sign").textContent = g.sign || "";
+    document.getElementById("fx").innerHTML = g.theme === "anulnou" ? fxAnulNou() : fxCraciun();
+    document.getElementById("msg").style.display = "none";
+  }
+  function hideGreeting() {
+    if (!greetShown) return;
+    greetShown = "";
+    document.getElementById("stage").classList.remove("greeting");
+    document.getElementById("fx").innerHTML = "";
+  }
+
   function render() {
+    const greet = greetingNow();
+    if (greet) { renderGreeting(greet); return; }
+    hideGreeting();
+    if (!data) { showMsg("Orarul nu poate fi încărcat momentan."); return; }
     const fixedRoom = qs.get("sala");          // ?sala=E-31 afișează o singură sală (ex. ecran la ușa sălii)
     const rooms = fixedRoom ? [fixedRoom] : (data.screens[SCREEN] || []);
     if (!rooms.length) { showMsg(`Ecranul ${esc(SCREEN)} nu este configurat.`); return; }
@@ -172,10 +325,22 @@
       const r = await fetch(`data/orar.json?v=${Date.now()}`, { cache: "no-store" });
       if (!r.ok) throw new Error(r.status);
       data = await r.json();
-      render();
-    } catch (e) {
-      if (!data) showMsg("Orarul nu poate fi încărcat momentan.");
-    }
+    } catch (e) { /* păstrăm ce aveam; urările nu depind de date */ }
+    render();
+    checkPage();
+  }
+
+  // Dacă pagina publicată s-a schimbat (cod nou), ecranul o reîncarcă singur, fără repornirea playerului.
+  let pageSrc = null;
+  async function checkPage() {
+    try {
+      const r = await fetch(`${location.pathname}?v=${Date.now()}`, { cache: "no-store" });
+      if (!r.ok) return;
+      const t = await r.text();
+      if (t.length < 2000 || t.indexOf("GREETINGS") < 0) return;       // răspuns ciudat: nu reîncărcăm pe el
+      if (pageSrc === null) pageSrc = t;
+      else if (t !== pageSrc) location.reload();
+    } catch (e) { /* fără rețea: mai încercăm data viitoare */ }
   }
 
   function currentIsEmpty() {
@@ -187,7 +352,7 @@
 
   function next() {
     // durata se alege după sala afișată acum: goală -> scurt, cu activități -> normal
-    timer = setTimeout(() => { if (data) { idx++; render(); } next(); },
+    timer = setTimeout(() => { if (data && !greetShown) idx++; render(); next(); },
                        (currentIsEmpty() ? EMPTY_SECONDS : SECONDS) * 1000);
   }
 
